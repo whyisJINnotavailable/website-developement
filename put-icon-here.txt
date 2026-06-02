@@ -1,0 +1,1 @@
+Put icon.png or icon.jpeg in this folder to show your FCITSA logo on the login page.
